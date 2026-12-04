@@ -14,7 +14,25 @@ html{color:#141414;background:#fff}header{color:#111;border-color:#d4d4d4;backgr
 #edge-next{right:env(safe-area-inset-right,0px)}
 main{padding-left:max(46px,4vw,calc(env(safe-area-inset-left,0px) + 46px));padding-right:max(46px,4vw,calc(env(safe-area-inset-right,0px) + 46px))}
 @media print{.edge-step{display:none!important}main{padding:0}}
-</style><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3dots"></head><body><header><a class="wc-home" href="https://ronandownes.github.io/" title="Well Connected home" aria-label="Well Connected home"><svg viewBox="0 0 40 40" aria-hidden="true" width="34" height="34"><circle cx="7" cy="7" r="5.5" fill="#E63329"/><circle cx="33" cy="7" r="5.5" fill="#3FAE49"/><circle cx="7" cy="33" r="5.5" fill="#2D7DD2"/><circle cx="33" cy="33" r="5.5" fill="#1A1A1A"/><circle cx="20" cy="20" r="5.5" fill="#858585"/></svg><span>Well Connected</span></a><span class="wc-page-title">Junior Cycle Maths Learning Outcomes</span><span class="wc-spacer"></span><a id="back" href="#contents" hidden>← Contents</a><button id="full" aria-label="Toggle full screen">Full screen</button></header><main><section id="contents"><h1>Well Connected Junior Cert Learning Outcomes</h1><p class="subtitle">Junior Cycle Mathematics · v5</p><nav class="toc" aria-label="Contents"><a href="#expectations"><span>Expectations for Students</span><span aria-hidden="true">›</span></a><a href="#unifying"><span>Unifying strand</span><span aria-hidden="true">›</span></a><a href="#number"><span>Number strand</span><span aria-hidden="true">›</span></a><a href="#geometry"><span>Geometry and trigonometry strand</span><span aria-hidden="true">›</span></a><a href="#algebra"><span>Algebra and functions strand</span><span aria-hidden="true">›</span></a><a href="#statistics"><span>Statistics and probability strand</span><span aria-hidden="true">›</span></a></nav><footer>Source: Junior Cycle Mathematics specification, printed pages 13–20, via the supplied v5 typeset reference. Transcribed reference; consult the official specification for authoritative wording.</footer></section><section class="panel" id="expectations" hidden><div class="heading"><h1>Expectations for Students</h1><button data-copy="expectations">Copy section as Markdown</button></div><p>Source: Junior Cycle Mathematics specification, printed pages
+
+/* Search across the original outcomes, without filtering or changing their wording. */
+.outcome-search{display:flex;align-items:center;gap:8px;margin:0;flex:0 1 270px;min-width:0}
+.outcome-search input{font:inherit;width:100%;min-width:0;border:1px solid #999;border-radius:6px;padding:.42rem .65rem;background:white;color:#111}
+.outcome-search input:focus-visible{outline:2px solid #17567d;outline-offset:2px}
+#outcome-results{font:1rem/1.45 system-ui,sans-serif;margin:0 0 1.5rem;padding:1rem;border:1px solid #ccc;border-radius:8px;background:#fafafa}
+#outcome-results h2{font:700 1.15rem/1.25 system-ui,sans-serif;margin:0 0 .4rem}
+#outcome-results ul{margin:.65rem 0 0;padding-left:1.2rem}
+#outcome-results li{padding:.32rem 0}
+#outcome-results a{color:#174e73}
+#outcome-results small{color:#444}
+#outcome-results p{margin:0}
+@media(max-width:680px){.outcome-search{order:10;flex:0 0 100%}.outcome{scroll-margin-top:120px}}
+@media print{.outcome-search,#outcome-results{display:none!important}}
+</style><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3dots"></head><body><header><a class="wc-home" href="https://ronandownes.github.io/" title="Well Connected home" aria-label="Well Connected home"><svg viewBox="0 0 40 40" aria-hidden="true" width="34" height="34"><circle cx="7" cy="7" r="5.5" fill="#E63329"/><circle cx="33" cy="7" r="5.5" fill="#3FAE49"/><circle cx="7" cy="33" r="5.5" fill="#2D7DD2"/><circle cx="33" cy="33" r="5.5" fill="#1A1A1A"/><circle cx="20" cy="20" r="5.5" fill="#858585"/></svg><span>Well Connected</span></a><span class="wc-page-title">Junior Cycle Maths Learning Outcomes</span><span class="wc-spacer"></span><a id="back" href="#contents" hidden>← Contents</a><button id="full" aria-label="Toggle full screen">Full screen</button><form class="outcome-search" role="search" aria-label="Search Junior Cycle learning outcomes">
+<input id="outcome-search" type="search" aria-label="Search outcome code or words" placeholder="Search outcomes (e.g. U.4)" autocomplete="off" aria-controls="outcome-results">
+</form></header><main><section id="outcome-results" aria-labelledby="outcome-search-title" hidden>
+<h2 id="outcome-search-title">Search results across all strands</h2><p id="outcome-search-count" role="status"></p><ul id="outcome-search-list"></ul>
+</section><section id="contents"><h1>Well Connected Junior Cert Learning Outcomes</h1><p class="subtitle">Junior Cycle Mathematics · v5</p><nav class="toc" aria-label="Contents"><a href="#expectations"><span>Expectations for Students</span><span aria-hidden="true">›</span></a><a href="#unifying"><span>Unifying strand</span><span aria-hidden="true">›</span></a><a href="#number"><span>Number strand</span><span aria-hidden="true">›</span></a><a href="#geometry"><span>Geometry and trigonometry strand</span><span aria-hidden="true">›</span></a><a href="#algebra"><span>Algebra and functions strand</span><span aria-hidden="true">›</span></a><a href="#statistics"><span>Statistics and probability strand</span><span aria-hidden="true">›</span></a></nav><footer>Source: Junior Cycle Mathematics specification, printed pages 13–20, via the supplied v5 typeset reference. Transcribed reference; consult the official specification for authoritative wording.</footer></section><section class="panel" id="expectations" hidden><div class="heading"><h1>Expectations for Students</h1><button data-copy="expectations">Copy section as Markdown</button></div><p>Source: Junior Cycle Mathematics specification, printed pages
 13–20.</p>
 <p>Expectations for students is an umbrella term that links learning
 outcomes with annotated examples of student work in the subject
@@ -362,5 +380,61 @@ sample data or graphical/numerical summaries of data</p></div></div></article><a
   prev.addEventListener('click', clickMoveFocus);
   next.addEventListener('click', clickMoveFocus);
   sync();
+})();
+</script>
+<script>
+(() => {
+  const box = document.getElementById('outcome-search');
+  const results = document.getElementById('outcome-results');
+  const list = document.getElementById('outcome-search-list');
+  const count = document.getElementById('outcome-search-count');
+  const clean = text => text.replace(/\s+/g, ' ').trim();
+  const index = [...document.querySelectorAll('article.outcome[id]')].map(article => {
+    const lead = clean(article.querySelector('.outhead p').textContent);
+    return {article, id:article.id, lead, strand:article.closest('.panel').querySelector('h1').textContent,
+      text:clean(article.textContent).toLowerCase()};
+  });
+  const render = () => {
+    const query = clean(box.value).toLowerCase();
+    results.hidden = !query;
+    list.replaceChildren();
+    if (!query) { count.textContent = ''; return; }
+    const terms = query.split(' ');
+    const compact = query.replace(/\s+/g, '').match(/^([a-z]+)\.?([0-9]+)$/);
+    const code = compact ? compact[1] + '.' + compact[2] : query;
+    const matches = index.filter(outcome => outcome.id.toLowerCase() === code ||
+      terms.every(term => outcome.text.includes(term) || outcome.strand.toLowerCase().includes(term)));
+    matches.sort((a,b) => Number(b.id.toLowerCase() === code) - Number(a.id.toLowerCase() === code));
+    count.textContent = matches.length ? matches.length + (matches.length === 1 ? ' outcome found.' : ' outcomes found.') : 'No outcomes found. Try a code or another word.';
+    for (const {id, lead, strand, article} of matches) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + id;
+      link.textContent = id + ' · ' + lead;
+      link.addEventListener('click', event => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        box.value = '';
+        render();
+        if (location.hash === '#' + id) article.scrollIntoView();
+        article.tabIndex = -1;
+        const focus = () => article.focus({preventScroll:true});
+        if (location.hash === '#' + id) focus();
+        else window.addEventListener('hashchange', focus, {once:true});
+      });
+      const label = document.createElement('small');
+      label.textContent = ' (' + strand + ')';
+      row.append(link, label);
+      list.append(row);
+    }
+  };
+  box.addEventListener('input', render);
+  box.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && box.value) { box.value = ''; render(); }
+  });
+  box.form.addEventListener('submit', event => {
+    event.preventDefault();
+    render();
+    list.querySelector('a')?.focus();
+  });
 })();
 </script></body></html>
